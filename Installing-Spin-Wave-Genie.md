@@ -103,6 +103,9 @@ $ mkdir build
 $ cd build
 $ cmake -G Ninja ..
 $ ninja
+```
+optional: install library in /usr/local
+```
 $ ninja install
 ```
 * Creating an XCode project:
