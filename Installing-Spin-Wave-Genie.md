@@ -64,3 +64,54 @@ Using your distribution's package manager, install the following
 * optional: TBB, Nlopt and doxygen.
 
 These dependencies are already installed on cncs2.sns.gov and the SNS analysis cluster. They can be rolled out to other analysis computers.
+
+##Compile Spin Wave Genie##
+
+Now that all of the prerequisite software is installed, you are ready to compile Spin Wave Genie.
+
+1. Get the source: You can get the source code for Spin Wave Genie by cloning the git repository.
+
+To clone the respository, type
+$ git clone https://github.com/SpinWaveGenie/SpinWaveGenie.git
+
+2. Compile and install Spin Wave Genie
+
+*  with autotools:
+
+Make is one of the most widespread build systems and included with most unix-based operating systems.
+```
+$ cd spin_wave_genie
+$ mkdir build
+$ cd build
+$ cmake ..
+$ make -j N
+$ make install
+```
+where N is the number of cores to use for the compilation.
+
+optional: install library in /usr/local
+```
+$ make install
+```
+
+* with ninja:
+
+Ninja is another build system born out of the Chromium browser project. Its distinguishing goal is to be fast and builds are always run in parallel.
+```
+$ cd spin_wave_genie
+$ mkdir build
+$ cd build
+$ cmake -G Ninja ..
+$ ninja
+$ ninja install
+```
+* Creating an XCode project:
+
+Software development is often more efficient within an integrated development environment (IDE) such as XCode.
+```
+$ cd spin_wave_genie
+$ mkdir build
+$ cd build
+$ cmake -G Xcode ..
+open spin_wave_genie.xcodeproj
+```
