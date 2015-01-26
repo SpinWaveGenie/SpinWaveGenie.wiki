@@ -72,8 +72,9 @@ Now that all of the prerequisite software is installed, you are ready to compile
 1. Get the source: You can get the source code for Spin Wave Genie by cloning the git repository.
 
 To clone the respository, type
+```
 $ git clone https://github.com/SpinWaveGenie/SpinWaveGenie.git
-
+```
 2. Compile and install Spin Wave Genie
 
 *  with autotools:
