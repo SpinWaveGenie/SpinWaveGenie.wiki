@@ -86,11 +86,10 @@ $ mkdir build
 $ cd build
 $ cmake ..
 $ make -j N
-$ make install
 ```
 where N is the number of cores to use for the compilation.
 
-optional: install library in /usr/local
+optional: install library in CMAKE_INSTALL_PREFIX, which by default is /usr/local.
 ```
 $ make install
 ```
@@ -105,7 +104,7 @@ $ cd build
 $ cmake -G Ninja ..
 $ ninja
 ```
-optional: install library in /usr/local
+optional: install library in CMAKE_INSTALL_PREFIX, which by default is /usr/local.
 ```
 $ ninja install
 ```
