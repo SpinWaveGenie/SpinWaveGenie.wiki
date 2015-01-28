@@ -81,7 +81,7 @@ $ git clone https://github.com/SpinWaveGenie/SpinWaveGenie.git
 
 Make is one of the most widespread build systems and included with most unix-based operating systems.
 ```
-$ cd spin_wave_genie
+$ cd SpinWaveGenie
 $ mkdir build
 $ cd build
 $ cmake ..
@@ -98,7 +98,7 @@ $ make install
 
 Ninja is another build system born out of the Chromium browser project. Its distinguishing goal is to be fast and builds are always run in parallel.
 ```
-$ cd spin_wave_genie
+$ cd SpinWaveGenie
 $ mkdir build
 $ cd build
 $ cmake -G Ninja ..
