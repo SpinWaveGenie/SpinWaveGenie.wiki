@@ -1,6 +1,6 @@
-[Ferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Ferromagnetic-chaint)
+[Ferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Ferromagnetic-chain)
 
-[Antiferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-1D-Antiferromagnet)
+[Antiferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Antiferromagnet-chain)
 
 [Villain Model](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Villain-Model)
 
