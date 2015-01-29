@@ -1,9 +1,9 @@
-[Ferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Ferromagnetic-chain)
+[Ferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-1:-Ferromagnetic-chain)
 
-[Antiferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Antiferromagnet-chain)
+[Antiferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-2:-Antiferromagnet-chain)
 
-[Villain Model](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-Villain-Model)
+[Villain Model](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-3:-Villain-model)
 
-[YFeO3](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-YFeO3)
+[YFeO3](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-4:-YFeO3)
 
-[Spinels - FeV2O4, MnV2O4](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example:-spinels)
+[Spinels - FeV2O4, MnV2O4](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-5:-Spinels)
