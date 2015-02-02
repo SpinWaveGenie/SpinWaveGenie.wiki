@@ -60,7 +60,7 @@ and follow the on-screen instructions. Lastly, we need to tap the keg homebrew/s
 ##Installing Prerequisites on Linux##
 
 Using your distribution's package manager, install the following 
-* required: g++, boost, git, cmake, boost, eigen. 
+* required: g++, boost, git, cmake, eigen. 
 * optional: TBB, Nlopt and doxygen.
 
 These dependencies are already installed on cncs2.sns.gov and the SNS analysis cluster. They can be rolled out to other analysis computers.
