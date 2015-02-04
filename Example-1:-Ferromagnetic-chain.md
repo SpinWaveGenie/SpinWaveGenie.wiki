@@ -112,7 +112,7 @@ int main()
     return 0;
 }
 ```
-<img src="https://github.com/SpinWaveGenie/SpinWaveGenie/blob/fmchain_images/examples/FMChain/FMChain.png" width="auto" height="600px" />
+<img src="https://github.com/SpinWaveGenie/SpinWaveGenie/blob/master/examples/FMChain/FMChain.png" width="auto" height="600px" />
 
 PowderAverage.cpp
 ```cpp
@@ -173,4 +173,4 @@ int main()
     return 0;
 }
 ```
-<img src="https://github.com/SpinWaveGenie/SpinWaveGenie/blob/fmchain_images/examples/FMChain/FMavg.png" width="auto" height="600px" />
+<img src="https://github.com/SpinWaveGenie/SpinWaveGenie/blob/master/examples/FMChain/FMavg.png" width="auto" height="600px" />
