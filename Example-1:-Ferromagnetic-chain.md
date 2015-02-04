@@ -1,21 +1,12 @@
 example files are at 
 https://github.com/SpinWaveGenie/SpinWaveGenie/tree/master/examples/FMChain
 
-detailed description coming soon!
-
 Dispersion.cpp
 ```cpp
 #define _USE_MATH_DEFINES
 #include <cmath>
-#include <fstream>
-#include <iostream>
 #include <string>
-#include <sstream>
-#include <vector>
-#include "SpinWaveGenie/Containers/Containers.h"
-#include "SpinWaveGenie/Genie/Genie.h"
-#include "SpinWaveGenie/Interactions/Interactions.h"
-#include "SpinWaveGenie/Plot/Plot.h"
+#include "SpinWaveGenie/SpinWaveGenie.h"
 
 using namespace std;
 using namespace SpinWaveGenie;
@@ -61,11 +52,7 @@ TwoDimensionalCut.cpp
 ```cpp
 #define _USE_MATH_DEFINES
 #include <cmath>
-#include <fstream>
-#include <iostream>
 #include <string>
-#include <sstream>
-#include <vector>
 #include "SpinWaveGenie/SpinWaveGenie.h"
 using namespace std;
 using namespace SpinWaveGenie;
@@ -118,15 +105,8 @@ PowderAverage.cpp
 ```cpp
 #define _USE_MATH_DEFINES
 #include <cmath>
-#include <fstream>
-#include <iostream>
 #include <string>
-#include <sstream>
-#include <vector>
-#include "SpinWaveGenie/Containers/Containers.h"
-#include "SpinWaveGenie/Genie/Genie.h"
-#include "SpinWaveGenie/Interactions/Interactions.h"
-#include "SpinWaveGenie/Plot/Plot.h"
+#include "SpinWaveGenie/SpinWaveGenie.h"
 
 using namespace std;
 using namespace SpinWaveGenie;
