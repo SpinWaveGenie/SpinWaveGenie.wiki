@@ -2,6 +2,7 @@ Detailed description and example script coming soon!
 
 reference: http://journals.aps.org/prb/abstract/10.1103/PhysRevB.89.014420
 
+CommonFunctions.cpp
 ```cpp
 #define _USE_MATH_DEFINES
 #include <cmath>
@@ -89,6 +90,7 @@ SpinWaveGenie::SpinWave createModel()
 }
 ```
 
+TwoDimensionalCut.cpp
 ```cpp
 #define _USE_MATH_DEFINES
 #include <cmath>
