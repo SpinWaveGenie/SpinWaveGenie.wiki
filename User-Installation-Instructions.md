@@ -1,4 +1,4 @@
-##Installing SpinWaveGenie on OS X With Homebrew##
+##Installing SpinWaveGenie on OS X
 Spin Wave Genie depends on several software packages and libraries which must installed before it can be compiled. The instructions below use [homebrew](http://brew.sh/) to greatly simplify installing and managing these dependencies.
 
 This page assumes that you have a standard terminal window open. Commands to run in the terminal will be indicated as below:
