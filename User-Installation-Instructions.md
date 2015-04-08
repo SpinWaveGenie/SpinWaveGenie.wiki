@@ -32,3 +32,5 @@ and follow the on-screen instructions. Lastly, we need to tap the keg SpinWaveGe
 1 $ brew install spinwavegenie
 ```
 # Linux
+
+RPM installation instructions coming soon!
