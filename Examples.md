@@ -1,3 +1,5 @@
+To run an example, change to the example's directory and type 'cmake . ' 
+
 1. [Ferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-1:-Ferromagnetic-chain)
 
 2. [Antiferromagnetic chain](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Example-2:-Antiferromagnetic-chain)
