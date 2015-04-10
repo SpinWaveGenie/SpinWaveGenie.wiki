@@ -23,7 +23,7 @@ $ indicates a shell prompt. As demonstrated above, if you type `echo hello world
 ```
 1 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-and follow the on-screen instructions. Lastly, we need to tap the keg SpinWaveGenie/Hombrew-SpinWaveGenie
+and follow the on-screen instructions. Lastly, we need to tap the keg spinwavegenie/spinwavegenie
 ```
 1 $ brew tap spinwavegenie/spinwavegenie
 ```
