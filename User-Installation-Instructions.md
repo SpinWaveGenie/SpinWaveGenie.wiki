@@ -27,9 +27,9 @@ and follow the on-screen instructions. Lastly, we need to tap the keg spinwavege
 ```
 1 $ brew tap spinwavegenie/spinwavegenie
 ```
-4. Use homebrew to install the following formula
+4. Use homebrew to install the following formula (`--HEAD` is required until we tag the 0.1.0 release)
 ```
-1 $ brew install spinwavegenie
+1 $ brew install --HEAD spinwavegenie
 ```
 # Linux
 
