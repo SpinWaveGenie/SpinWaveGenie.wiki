@@ -1,7 +1,7 @@
-#Install Spin Wave Genie#
+#Install SpinWaveGenie#
 ##Software Prerequisites##
 
-Spin Wave Genie links to on a number of software packages and libraries. On OS X, these can be install with homebrew. They are already installed on the SNS Remote Analysis Cluster. 
+SpinWaveGenie links to on a number of software packages and libraries. On OS X, these can be install with homebrew. They are already installed on the SNS Remote Analysis Cluster. 
 
 Required to compile:
 * [CMake](http://www.cmake.org/) 2.8.12 or later
@@ -19,7 +19,7 @@ Developer Documentation
 * [Doxygen](http://www.stack.nl/~dimitri/doxygen/) 1.6.1 or later
 
 ##Installing Prerequisites on OS X With Homebrew##
-Spin Wave Genie depends on several software packages and libraries which must installed before it can be compiled. The instructions below use [homebrew](http://brew.sh/) to greatly simplify installing and managing these dependencies.
+SpinWaveGenie depends on several software packages and libraries which must installed before it can be compiled. The instructions below use [homebrew](http://brew.sh/) to greatly simplify installing and managing these dependencies.
 
 This page assumes that you have a standard terminal window open. Commands to run in the terminal will be indicated as below:
 ```    
@@ -65,13 +65,13 @@ Using your distribution's package manager, install the following
 
 These dependencies are already installed on cncs2.sns.gov and the SNS analysis cluster. They can be rolled out to other analysis computers.
 
-##Compile Spin Wave Genie##
+##Compile SpinWaveGenie##
 
 Now that all of the prerequisite software is installed, you are ready to compile Spin Wave Genie.
 
 1. Get the source: You can get the source code for Spin Wave Genie by cloning the git repository.
 
-To clone the respository, type
+To clone the repository, type
 ```
 $ git clone https://github.com/SpinWaveGenie/SpinWaveGenie.git
 ```
