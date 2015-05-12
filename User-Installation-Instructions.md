@@ -34,4 +34,13 @@ and follow the on-screen instructions. Lastly, we need to tap the keg spinwavege
 
 ## Installing SpinWaveGenie on Linux.
 
-RPM installation instructions coming soon!
+### rpm based systems
+
+This assumes that you already have `rpmbuild` installed. If there is a error in the build it will likely be a missing dependency. See the [developer software prequisites](/SpinWaveGenie/SpinWaveGenie/wiki/Installing-SpinWaveGenie#software-prerequisites) for more information.
+1. Download the [latest release](/SpinWaveGenie/SpinWaveGenie/releases/latest) `src.rpm`
+2. `rpmbuild --rebuild SpinWaveGenie-0.1.1-1.el6.src.rpm`
+3. `sudo yum install ~/rpmbuild/RPMS/x86_64/SpinWaveGenie-*.rpm` installs the debuginfo as well.
+
+### from source
+
+See the [developer installation instructions](/SpinWaveGenie/SpinWaveGenie/wiki/Installing-SpinWaveGenie)
