@@ -1,7 +1,7 @@
 #Install SpinWaveGenie#
 ##Software Prerequisites##
 
-SpinWaveGenie links to on a number of software packages and libraries. On OS X, these can be install with homebrew. They are already installed on the SNS Remote Analysis Cluster. 
+SpinWaveGenie links to on a number of software packages and libraries. On OS X, these can be install with homebrew. On linux, these can be installed with your distribution's package manager. For Windows, some software must be downloaded and installed, and third party libraries are provided a separate repository.  
 
 Required to compile:
 * [CMake](http://www.cmake.org/) 2.8.12 or later (3.0+ recommended)
@@ -65,6 +65,24 @@ Using your distribution's package manager, install the following
 
 These dependencies are already installed on cncs2.sns.gov and the SNS analysis cluster. They can be rolled out to other analysis computers.
 
+##Installing Prerequisites on Windows##
+
+Download and install Visual Studio 2013 Community Edition from [here](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+
+Download and install cmake from [here](http://www.cmake.org/download/)
+
+Download and install git from [here](https://msysgit.github.io/)
+
+Clone the ThirdPartyVC120 repository to c:\projects\ThirdPartyVC120
+* Use Git GUI or 
+* Using git bash type the following
+```
+1 $ cd /
+2 $ mkdir projects
+3 $ cd projects
+4 $ git clone https://github.com/SpinWaveGenie/ThirdPartyVC120.git
+```
+
 ##Compile SpinWaveGenie##
 
 Now that all of the prerequisite software is installed, you are ready to compile Spin Wave Genie.
@@ -73,54 +91,75 @@ Now that all of the prerequisite software is installed, you are ready to compile
 
 To clone the repository, type
 ```
-$ git clone https://github.com/SpinWaveGenie/SpinWaveGenie.git
+1 $ git clone https://github.com/SpinWaveGenie/SpinWaveGenie.git
 ```
 2. Compile and install Spin Wave Genie
 
-*  with autotools:
+*  with autotools on Linux & OS X:
 
 Make is one of the most widespread build systems and included with most unix-based operating systems.
 ```
-$ cd SpinWaveGenie
-$ mkdir build
-$ cd build
-$ cmake ..
-$ make -j N
+1 $ cd SpinWaveGenie
+2 $ mkdir build
+3 $ cd build
+4 $ cmake ..
+5 $ make -j N
 ```
 where N is the number of cores to use for the compilation.
 
 optional: install library in CMAKE_INSTALL_PREFIX, which by default is /usr/local.
 ```
-$ make install
+1 $ make install
 ```
 
-* with ninja:
+* with ninja on OSX & Linux:
 
 Ninja is another build system born out of the Chromium browser project. Its distinguishing goal is to be fast and builds are always run in parallel.
 ```
-$ cd SpinWaveGenie
-$ mkdir build
-$ cd build
-$ cmake -G Ninja ..
-$ ninja
+1 $ cd SpinWaveGenie
+2 $ mkdir build
+3 $ cd build
+4 $ cmake -G Ninja ..
+5 $ ninja
 ```
 optional: install library in CMAKE_INSTALL_PREFIX, which by default is /usr/local.
 ```
-$ ninja install
+1 $ ninja install
 ```
 * Creating an XCode project:
 
 Software development is often more efficient within an integrated development environment (IDE) such as XCode.
 ```
-$ cd spin_wave_genie
-$ mkdir build
-$ cd build
-$ cmake -G Xcode ..
+1 $ cd SpinWaveGenie
+2 $ mkdir build
+3 $ cd build
+4 $ cmake -G Xcode ..
 open spin_wave_genie.xcodeproj
 ```
+
+With MS Visual Studio on Windows
+
+From the command line (cmd.exe) type the following
+```
+1 $ cd SpinWaveGenie
+2 $ mkdir build
+3 $ cd build
+4 $ cmake -C ../.appveyor.cmake ..
+```
+One can also setup the visual studio project from the CMake gui by typing in the location of the source code, where to build the binaries and iteratively pressing "Configure" and editing entries. After you are satisfied with all enteries, press "Generate".
+
+To build from the command line type
+```
+1 $ cmake --build . -- cmd: cmake --build . -- /p:Configuration=BUILDTYPE /m:N
+```
+Alternatively, open the solution file spin_wave_genie.sln in Visual Studio.
+
+where BUILDTYPE is Release,RelWithDebInfo,Debug and N is the number of cores to use for compilation.
+
+
 ##Build options##
 
-Here is a list of all the build options that may be changed by CMake. To changes these settings, cd to your build directory and run
+Here is a list of all the build options that may be changed by CMake. To changes these settings, go to your build directory and run
 ```
 $ ccmake .
 ```
