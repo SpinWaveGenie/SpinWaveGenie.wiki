@@ -65,7 +65,6 @@ SpinWaveGenie::SpinWave createModel()
     // add Cell cell to the builder
     SpinWaveBuilder builder(cell);
     
-
     // defining interactions.
     InteractionFactory interactions;
    
@@ -217,7 +216,7 @@ void alongLAxis()
     kPoints = Line.getPoints();
     twodimcut.setFilename("YFeO3_3_1_L");
     twodimcut.setPoints(kPoints);
-    //twodimcut.save();
+    twodimcut.save();
 }
 
 int main()
