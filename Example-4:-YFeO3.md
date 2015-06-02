@@ -9,7 +9,7 @@ CommonFunctions.cpp
 #include <string>
 #include "CommonFunctions.h"
 
-// avoid appending SpinWaveGenie::
+// avoid appending SpinWaveGenie:: to everything in the namespace
 using namespace SpinWaveGenie;
 
 SpinWaveGenie::SpinWave createModel()
