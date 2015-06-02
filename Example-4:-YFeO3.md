@@ -121,6 +121,7 @@ SpinWaveGenie::SpinWave createModel()
     builder.addInteraction(interactions.getDzyaloshinskiiMoriya("D2",-0.028,zhat,name4,name1,3.8,4.3));
     builder.addInteraction(interactions.getDzyaloshinskiiMoriya("D2",-0.028,zhat,name3,name2,3.8,4.3));
 
+    //return SpinWave object containing the cell, sublattices and interactions.
     return builder.createElement();
 }
 ```
