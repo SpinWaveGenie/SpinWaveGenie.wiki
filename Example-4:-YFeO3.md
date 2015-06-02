@@ -221,7 +221,7 @@ void alongLAxis()
 
 int main()
 {
-    //alongKAxis();
+    alongKAxis();
     alongLAxis();
     return 0;
 }
