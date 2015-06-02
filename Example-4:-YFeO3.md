@@ -37,6 +37,7 @@ SpinWaveGenie::SpinWave createModel()
     // add atom to sublattice name1 at position (0,0.5,0) in reduced lattice units.
     cell.addAtom(name1,0.0,0.5,0.0);
 
+    //repeat for Sublattice Fe2,Fe3 and Fe4
     Sublattice Fe2;
     std::string name2 = "Fe2";
     Fe2.setName(name2);
