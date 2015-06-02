@@ -1,6 +1,6 @@
 #Install SpinWaveGenie#
 
-The instructions below are intended for building OS X and Linux only. Building on Windows is **experimental** and instructions are available [here](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Developer-Installation-Instructions---Windows)
+The instructions below are intended for building SpinWaveGenie on OS X and Linux only. Building on Windows is significantly different and should be considered experimental. For those still undeterred, instructions are available [here](https://github.com/SpinWaveGenie/SpinWaveGenie/wiki/Developer-Installation-Instructions-Windows)
  
 ##Software Prerequisites##
 
