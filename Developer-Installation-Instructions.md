@@ -8,7 +8,7 @@ SpinWaveGenie links to on a number of software packages and libraries. On OS X, 
 
 Required to compile:
 * [CMake](http://www.cmake.org/) 2.8.12 or later (3.0+ recommended)
-* C++11 Compiler (GCC 4.4+, AppleClang) 
+* C++11 Compiler (GCC 4.8+, AppleClang) 
 * [boost](http://www.boost.org/) 
 * [Eigen ](http://eigen.tuxfamily.org/index.php?title=Main_Page) 
 
